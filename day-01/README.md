@@ -33,4 +33,28 @@ Question1- Vihari<br>
 Question2-Buzz<br>
 <br>
 <br>
-The final question is to disable the unwanted user's account that logged in
+The final question is to disable the unwanted user's account that logged in<br>
+Important Notes<br>
+Wareville emptied on Nov 30 at 18:00 so any logins after that is worth investigating<br>
+We have 4 logins after the given time above that we can mark as suspicious<br>
+<br>
+<br>
+<img width="942" height="935" alt="IMAGE5" src="https://github.com/user-attachments/assets/5a13dd41-152b-460b-a1fc-4d481fc731cd" />
+<br>
+As we can see, this login was from vihari. What does his alibi say?
+<br>
+<br>
+<img width="938" height="930" alt="IMAGE6" src="https://github.com/user-attachments/assets/876a9dd7-36ef-4618-ac7e-40ec5206f717" />
+the user named viharo said self that the administrator account should only be used for legitimate reasons, so that rules out vihari
+<br>
+<br>
+The next suspect on the list is the account named svc_backup. What does the notice board say about this?
+<img width="942" height="943" alt="IMAGE7" src="https://github.com/user-attachments/assets/733aa23c-5352-4b78-ac74-a28735e8d9ce" />
+<br>
+<img width="937" height="947" alt="IMAGE8" src="https://github.com/user-attachments/assets/a7e54f04-d6d2-4ebc-854e-bf2ffb9add7e" />
+<br>
+It says here that the systems do a routine backup at 2AM, which matches the time this account was active in the Event Viewer Logs. Lets go on to the next suspect
+<br>
+<br>
+
+
