@@ -18,4 +18,14 @@ Important Note- Instructions specify "Wareville emptied at 18:00 on 30 Nov" and 
 <img width="1910" height="951" alt="IMAGE2" src="https://github.com/user-attachments/assets/2a830889-4194-4dac-ae4f-fe1af0fed4ba" />
 <br>
 After changing the Event Viewer ID to 4624 the returned accounts provide information about what accounts logged on with the date the user's logged on etc.<br>
+<br>
 
+Step 5 requires us to open the Mail and Notice Board, and check for each user's alibis to see if the user has a valid reason for login on in the odd time period.
+<br>
+With these 2 apps open we can answer our first 2 questions
+<br>
+<br>
+<img width="1888" height="943" alt="IMAGE3" src="https://github.com/user-attachments/assets/d5506915-c5ff-431e-9550-c2f25c72169a" />
+<br>
+<img width="1893" height="938" alt="IMAGE4" src="https://github.com/user-attachments/assets/d775011c-da49-4582-ba64-437f784d3053" />
+<br>
