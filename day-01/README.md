@@ -29,3 +29,8 @@ With these 2 apps open we can answer our first 2 questions
 <br>
 <img width="1893" height="938" alt="IMAGE4" src="https://github.com/user-attachments/assets/d775011c-da49-4582-ba64-437f784d3053" />
 <br>
+Question1- Vihari<br>
+Question2-Buzz<br>
+<br>
+<br>
+The final question is to disable the unwanted user's account that logged in
