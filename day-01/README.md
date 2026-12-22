@@ -86,5 +86,25 @@ We can see that betti_user is part of the administrator group. The user logged i
 <br> 
 <br>
 When we disable the account, we recieve the flag for this room, so that means the user betti_user was the suspicious user
-
-
+<br>
+<br>
+<br>
+<h1>BONUS QUESTION</h1>
+<br>
+We are asked to look around the room and see how the user could have logged in
+<br>
+During the user investigation we never checked the recycle bin
+<br>
+<img width="748" height="370" alt="B1" src="https://github.com/user-attachments/assets/dabae2a0-3dde-4fde-a52a-7f35860ba950" />
+<br>
+We can see there is 3 .txt filesinside the recycle bin. What do they say?
+<br>
+<img width="752" height="376" alt="B1 5" src="https://github.com/user-attachments/assets/9db82978-59d7-4598-8e7f-f8dbc06f36ac" />
+<br>
+<img width="751" height="371" alt="B2" src="https://github.com/user-attachments/assets/8f597a3e-3b4c-4075-8722-abd96d821779" />
+<br>
+<img width="751" height="376" alt="B3" src="https://github.com/user-attachments/assets/e78136d6-1a52-45d2-8d4d-dc40f3b8dcca" />
+<br>
+<br>
+Problem found. In the last .txt file we can see the new intern Buzz never changed the password to the administrator account so it was left with its default password<br>
+The problem with a default password is that it can be guessed too easily
