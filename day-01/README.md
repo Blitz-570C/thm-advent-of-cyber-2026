@@ -75,6 +75,16 @@ So that means there is only one login left outisde of the normal login times<br>
 <img width="941" height="933" alt="IMAGE10" src="https://github.com/user-attachments/assets/5f28b259-3035-42d7-bc77-bfbdc8c1878a" />
 <br>
 <br>
-
+The user called betti_user logged in outside of the normal times. And keep in mind the message on the notice board said that the administrator account should only be used for emergencies. If we look to which groups the different users belong to, we can learn this about the account betti_user<br>
+<img width="947" height="907" alt="bonusi" src="https://github.com/user-attachments/assets/5a869f35-9d47-4109-abb9-b25fd2dd3df6" />
+<br>
+<img width="946" height="927" alt="IMAGE11" src="https://github.com/user-attachments/assets/b5fe7963-20f7-43e1-8201-edd29c1635bd" />
+<br>
+<br>
+We can see that betti_user is part of the administrator group. The user logged in outside of normal login hours and the activity violates what the Vihari's message on the notice board said. Let's disbale the user betti_user<br>
+<img width="936" height="903" alt="IMAGE12_SUCCESS" src="https://github.com/user-attachments/assets/405527bb-414e-4211-9141-9ab135b0df6f" />
+<br> 
+<br>
+When we disable the account, we recieve the flag for this room, so that means the user betti_user was the suspicious user
 
 
