@@ -41,12 +41,16 @@ We have 4 logins after the given time above that we can mark as suspicious<br>
 <br>
 <img width="942" height="935" alt="IMAGE5" src="https://github.com/user-attachments/assets/5a13dd41-152b-460b-a1fc-4d481fc731cd" />
 <br>
-As we can see, this login was from vihari. What does his alibi say?
+As we can see, this login was from vihari. What does her alibi say?
 <br>
 <br>
 <img width="938" height="930" alt="IMAGE6" src="https://github.com/user-attachments/assets/876a9dd7-36ef-4618-ac7e-40ec5206f717" />
 <br>
-The user named vihari said himself that the administrator account should only be used for legitimate reasons, so that rules out vihari
+The user named vihari said herself that the administrator account should only be used for legitimate reasons. But a key piece of evidence can be found inside of the mail<br>
+<img width="950" height="907" alt="MAIL" src="https://github.com/user-attachments/assets/734fb91c-b5fd-4775-8851-12be0d6ce55f" />
+<br>
+<br>
+In the mail congratulating Vihari for employee of the month we can see that the mail says she will be logging in remotely from time to time over the holidays, which explains why there was a remote login from Vihari. And we can see she logged into the account to make the account for the new intern called Buzz so that rules out Vihari
 <br>
 <br>
 The next suspect on the list is the account named svc_backup. What does the notice board say about this?
@@ -57,5 +61,20 @@ The next suspect on the list is the account named svc_backup. What does the noti
 It says here that the systems do a routine backup at 2AM, which matches the time this account was active in the Event Viewer Logs. Lets go on to the next suspect
 <br>
 <br>
+<img width="948" height="902" alt="phis" src="https://github.com/user-attachments/assets/0e56d033-0af4-43cd-8bf4-44b40c3c086b" />
+<br>
+While scrolling through the emails, we can see this suspicious email. we can decare this as a phising email based of a few notes<br>
+1-The sense of urgency in the email<br>
+2-Sounds too good to be true<br>
+<br>
+Out of the pool of 3 suspects we made earlier we have 1 left, the user called betti_user. Based of the suspicious login period 2 remain. one of those logins belong to us. We can see that in the Event Viewer Logs<br>
+<img width="950" height="940" alt="IMAGE9_Own_LOGIN" src="https://github.com/user-attachments/assets/93a0d6c6-5f35-40b3-8564-852eb4805474" />
+<br>
+<br>
+So that means there is only one login left outisde of the normal login times<br>
+<img width="941" height="933" alt="IMAGE10" src="https://github.com/user-attachments/assets/5f28b259-3035-42d7-bc77-bfbdc8c1878a" />
+<br>
+<br>
+
 
 
